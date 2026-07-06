@@ -1,0 +1,12 @@
+.venv/
+.git/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.agents/
+.agents/
+.pytest_cache/
+tests/
+specs/
+scratch/

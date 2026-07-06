@@ -1,0 +1,13 @@
+# agents-cli project manifest — lets `agents-cli run/eval/playground` find the
+# concierge agent at the conventional app/ path (thin wrapper around
+# newsboard.serve.concierge; the deployable service is newsboard-serve).
+name: newsboard
+agent_directory: app
+region: europe-central2
+base_template: adk
+acli_version: "1.0.0"
+language: python
+create_params:
+  deployment_target: cloud_run
+  cicd_runner: skip
+  agent_guidance_filename: AGENTS.md
